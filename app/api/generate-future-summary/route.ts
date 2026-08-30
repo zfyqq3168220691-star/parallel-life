@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { chatCompletion } from "@/lib/deepseek";
 
+export const maxDuration = 26;
+
 const SYSTEM_PROMPT = `你是「探索回顾引擎」。你回顾用户的一段未来探索旅程，生成复盘式总结。
 
 ## 输出格式（严格 JSON）

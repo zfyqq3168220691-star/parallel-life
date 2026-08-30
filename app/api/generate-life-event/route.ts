@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { chatCompletion } from "@/lib/deepseek";
 
+export const maxDuration = 26;
+
 const SYSTEM_PROMPT = `你是一个人生推演引擎。你生成沉浸式的人生事件叙事，并追踪叙事状态。
 
 ## 输出格式（严格 JSON）

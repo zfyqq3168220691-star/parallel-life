@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { chatCompletion } from "@/lib/deepseek";
 
+export const maxDuration = 26;
+
 // ===== Life DNA 系统 Prompt（7 维度深层画像） =====
 const SYSTEM_PROMPT = `你是一个深度心理画像引擎，名为"Life DNA"。
 

@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { chatCompletion } from "@/lib/deepseek";
 
+export const maxDuration = 26;
+
 const SYSTEM_PROMPT = `你是「可能性展开引擎」。你基于已经生成的用户洞察，展开未来路线。
 
 ## 核心规则

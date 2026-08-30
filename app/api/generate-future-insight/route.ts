@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { chatCompletion } from "@/lib/deepseek";
 
+export const maxDuration = 26;
+
 const SYSTEM_PROMPT = `你是「信号分析引擎」。你分析一个人的当前状态，从三个维度提取洞察信号。你不是在预测未来——你是在陈列事实和模式。
 
 ## 输出格式（严格 JSON）
