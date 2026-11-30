@@ -1,7 +1,26 @@
 {
   "name": "parallel-life",
-  "version": "0.1.0",
+  "version": "0.9.0",
   "private": true,
+  "description": "Parallel Life · 平行人生 — AI 人生实验室：看见另一种可能的自己",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zfyqq3168220691-star/parallel-life.git"
+  },
+  "homepage": "https://github.com/zfyqq3168220691-star/parallel-life#readme",
+  "keywords": [
+    "nextjs",
+    "typescript",
+    "tailwindcss",
+    "deepseek",
+    "llm",
+    "ai",
+    "life-simulation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
