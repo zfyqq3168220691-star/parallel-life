@@ -1,5 +1,5 @@
 @echo off
-cd /d "D:\deepseek-API\project\平行人生"
+cd /d "%~dp0"
 echo 🧬 Parallel Life 正在启动...
 echo.
 echo   本地访问: http://localhost:3000
