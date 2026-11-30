@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Netlify 本地构建产物（已 gitignore，不应参与 lint）
+    ".netlify/**",
   ]),
 ]);
 
